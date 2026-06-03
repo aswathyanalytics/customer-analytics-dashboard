@@ -2,16 +2,16 @@
 
 ## Overview
 
-This Power BI dashboard analyses customer demographics, income levels, spending behaviour, and customer segmentation.
+This project presents a Power BI dashboard analysing customer demographics, income levels, spending behaviour, and customer segmentation.
 
 ## Tools Used
 
 * Power BI
+* Data Analytics
 * Data Visualisation
 * Business Intelligence
-* Data Analytics
 
-## Key KPIs
+## Dashboard KPIs
 
 * Total Customers: 2,240
 * Average Income: €52.25K
@@ -26,15 +26,15 @@ This Power BI dashboard analyses customer demographics, income levels, spending 
 ## Dashboard Features
 
 * KPI Cards
-* Customer Segmentation
-* Income Analysis
-* Spending Analysis
-* Business Insights
+* Income Analysis by Education Level
+* Customer Segmentation by Marital Status
+* Product Spending Analysis
+* Business Insights Summary
 
 ## Skills Demonstrated
 
 * Data Analysis
 * Dashboard Development
 * KPI Reporting
-* Data Storytelling
 * Business Intelligence
+* Data Storytelling
